@@ -1,0 +1,6 @@
+{
+  "collection_id": "avalanche_flower_stories",
+  "repo": "jbg-avalanche-flower-stories",
+  "holds": ["promo/avalanche_flower_stories/", "promo_banner/avalanche_flower_stories/"],
+  "map": "jackbeatnic.github.io: data/board_hosts.json"
+}
